@@ -1,0 +1,118 @@
+
+ /* LoginSignup.css */
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f7f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  width: 380px;
+  padding: 40px 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.header {
+  margin-bottom: 30px;
+}
+
+.text {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+}
+
+.underline {
+  width: 80px;
+  height: 4px;
+  background: #6c63ff;
+  margin: 10px auto 30px;
+}
+
+.inputs {
+  margin-bottom: 20px;
+}
+
+.input {
+  position: relative;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+
+input[type="text"], 
+input[type="email"], 
+input[type="password"] {
+  width: 100%;
+  padding: 15px;
+  padding-left: 60px;
+  border: 1px solid #ddd;
+  border-radius: 30px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus, 
+input[type="email"]:focus, 
+input[type="password"]:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 8px rgba(108, 99, 255, 0.2);
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+img {
+  position: absolute;
+  left: 20px;
+}
+
+.forgot {
+  font-size: 14px;
+  color: #999;
+  margin-top: 10px;
+}
+
+.forgot span {
+  color: #6c63ff;
+  cursor: pointer;
+}
+.forgot span:hover{
+    color: darkblue;
+}
+
+.submit-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.submit {
+  width: 48%;
+  background: #4d47c2;
+  color: white;
+  padding: 15px 0;
+  border-radius: 30px;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.submit:hover {
+  transform: scale(1.02);
+}
+.gray{
+    background-color: gray;
+    color: white;
+}
+
